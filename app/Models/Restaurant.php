@@ -5,7 +5,7 @@ namespace App\Models;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\SoftDeletes;
 
-class Cinema extends Model
+class Restaurant extends Model
 {
     //mendaftar extends model
     use SoftDeletes;
@@ -13,15 +13,15 @@ class Cinema extends Model
     protected $fillable=['name','location'];
 
     //fungsi relasi, karna one to mny, nama nya
-    public function schedles()
+    public function reservations()
     {
         //pendefinisian jenis relasi ( one to one / one to many)
-        return $this->hasMany(Schedule::class);
+        return $this->hasMany(Reservation::class);
 
     }
-     public function cinema()
+     public function restaurant()
     {
-        return $this->belongsTo(Cinema::class);
+        return $this->belongsTo(Restaurant::class);
     }
 
 
