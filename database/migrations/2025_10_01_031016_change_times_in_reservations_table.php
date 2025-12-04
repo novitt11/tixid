@@ -11,8 +11,8 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::table('tickets', function (Blueprint $table) {
-            $table->json('rows_of_seats')->change();
+        Schema::table('reservations', function (Blueprint $table) {
+            $table->json('times')->change();
         });
     }
 

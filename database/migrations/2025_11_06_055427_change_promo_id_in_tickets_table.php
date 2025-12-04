@@ -11,8 +11,8 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::table('tickets', function (Blueprint $table) {
-            $table->foreignId('promo_id')->nullable()->change();
+        Schema::table('orders', function (Blueprint $table) {
+            $table->foreignId('promotion_id')->nullable()->change();
         });
     }
 

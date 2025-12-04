@@ -11,7 +11,7 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::create('promos', function (Blueprint $table) {
+        Schema::create('promotions', function (Blueprint $table) {
     $table->id();
     $table->string('promo'); // harus sama seperti di form & controller
     $table->enum('tipe_promo', ['percent', 'fixed']);
@@ -28,6 +28,6 @@ return new class extends Migration
      */
     public function down(): void
     {
-        Schema::dropIfExists('promos');
+        Schema::dropIfExists('promotions');
     }
 };

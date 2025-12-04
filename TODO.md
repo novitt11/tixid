@@ -1,13 +1,13 @@
 # Retheming Cinema App to Restaurant App
 
 ## Models
-- [ ] Rename Cinema.php to Restaurant.php and update class, fillables, relations
-- [ ] Rename Movie.php to Menu.php and update class, fillables, relations
-- [ ] Rename Schedule.php to Reservation.php and update class, fillables, relations
-- [ ] Rename Ticket.php to Order.php and update class, fillables, relations
-- [ ] Rename Promo.php to Promotion.php and update class, fillables, relations
-- [ ] Rename TicketPayment.php to OrderPayment.php and update class, fillables, relations
-- [ ] Update User.php relations if needed
+- [x] Rename Cinema.php to Restaurant.php and update class, fillables, relations
+- [x] Rename Movie.php to Menu.php and update class, fillables, relations
+- [x] Rename Schedule.php to Reservation.php and update class, fillables, relations
+- [x] Rename Ticket.php to Order.php and update class, fillables, relations
+- [x] Rename Promo.php to Promotion.php and update class, fillables, relations
+- [x] Rename TicketPayment.php to OrderPayment.php and update class, fillables, relations
+- [x] Update User.php relations if needed
 
 ## Controllers
 - [ ] Rename CinemaController.php to RestaurantController.php and update methods

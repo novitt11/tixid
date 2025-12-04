@@ -28,7 +28,7 @@ return new class extends Migration
      */
     public function down(): void
     {
-        Schema::dropIfExists('ticket_payments');
+        Schema::dropIfExists('order_payments');
     }
 };
 

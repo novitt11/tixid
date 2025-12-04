@@ -11,13 +11,18 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::create('cinemas', function (Blueprint $table) {
+        Schema::create('menus', function (Blueprint $table) {
             $table->id();
             $table->string('name');
-            $table->text('location');
+            $table->string('category');
+            $table->decimal('price', 8, 2);
+            $table->string('chef');
+            $table->integer('dietary_rating');
+            $table->text('description');
+            $table->string('image');
+            $table->boolean('available')->default(true);
             $table->timestamps();
             $table->softDeletes();
-
         });
     }
 
@@ -26,6 +31,6 @@ return new class extends Migration
      */
     public function down(): void
     {
-        Schema::dropIfExists('cinemas');
+        Schema::dropIfExists('menus');
     }
 };

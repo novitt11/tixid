@@ -11,18 +11,17 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::create('tickets', function (Blueprint $table) {
+        Schema::create('orders', function (Blueprint $table) {
             $table->id();
             $table->foreignId('user_id')->constrained('users');
-            $table->foreignId('schedule_id')->constrained('schedules');
-            $table->foreignId('promo_id')->nullable()->constrained('promos');
+            $table->foreignId('reservation_id')->constrained('reservations');
+            $table->foreignId('promotion_id')->nullable()->constrained('promotions');
             $table->date('date');
-            $table->string('rows_of_seats');
+            $table->json('table_numbers');
             $table->integer('quantity');
             $table->integer('total_price');
-            $table->boolean('actived');
-$table->timestamps();
-
+            $table->boolean('status');
+            $table->timestamps();
             $table->softDeletes();
         });
     }

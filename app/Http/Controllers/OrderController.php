@@ -1,10 +1,10 @@
 <?php
 namespace App\Http\Controllers;
 
-use App\Models\Promo;
-use App\Models\Schedule;
-use App\Models\Ticket;
-use App\Models\TicketPayment;
+use App\Models\Promotion;
+use App\Models\Reservation;
+use App\Models\Order;
+use App\Models\OrderPayment;
 use Illuminate\Http\Request;
 // use SimpleSoftwareIO\Qrcode\Facades\Qrcode;
 use Illuminate\Support\Facades\Storage;
@@ -12,7 +12,7 @@ use SimpleSoftwareIO\QrCode\Facades\QrCode;
 use Barryvdh\DomPDF\Facade\Pdf;
 
 
-class TicketController extends Controller
+class OrderController extends Controller
 {
 
     public function showSeats($scheduleId, $hourId)
